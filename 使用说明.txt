@@ -1,0 +1,8 @@
+花开予你 · 九款花语盲盒　Full HD　灵犀
+
+完整解压后，用电脑上的 Chrome 或 Edge 打开 index.html，保留同级 media 文件夹。
+点选或随机开启礼盒，切换「完整版」或「纯花语」，点金色按钮下载 MP4。
+
+运行网页无需安装依赖。若要将整套礼盒做成单独一个 HTML 文件，在项目根目录运行
+python tools/build.py --single
+结果在 dist/index.html。开发说明与素材使用范围见 README.md 和 THIRD_PARTY_NOTICES.md。
